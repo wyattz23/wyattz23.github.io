@@ -28,7 +28,7 @@ sections:
         - statistic: "30+"
           description: |
             Manuscripts
-        - statistic: "1150+"
+        - statistic: "1200+"
           description: |
             Citations
         - statistic: "18"
