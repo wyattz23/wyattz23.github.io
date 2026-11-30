@@ -25,7 +25,7 @@ sections:
   - block: stats
     content:
       items:
-        - statistic: "30+"
+        - statistic: "40+"
           description: |
             Manuscripts
         - statistic: "1200+"
